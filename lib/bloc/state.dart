@@ -22,3 +22,9 @@ class NavigateToProfileActionState extends LearningActionState {
   final String token;
   NavigateToProfileActionState({required this.token});
 }
+
+class ProfileDataState extends LearningState {
+  final UserModel user;
+
+  ProfileDataState({required this.user});
+}

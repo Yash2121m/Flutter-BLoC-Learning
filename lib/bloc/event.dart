@@ -10,3 +10,9 @@ class LearningAuthEvent extends LearningEvent {
 
   LearningAuthEvent({required this.username, required this.password});
 }
+
+class LearningProfileEvent extends LearningEvent{
+  final String token;
+
+  LearningProfileEvent({required this.token});
+}

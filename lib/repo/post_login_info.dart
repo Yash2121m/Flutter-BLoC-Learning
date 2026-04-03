@@ -31,7 +31,7 @@ FutureOr<void> authLoginInfo(
     if (response.statusCode == 200) {
       String token = data['accessToken'];
 
-      emit(LoginSuccessState(token: token));
+      emit(NavigateToProfileActionState(token: token));
     } else {
       emit(LearningErrorState(message: 'Login failed'));
     }
